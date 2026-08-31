@@ -1,0 +1,97 @@
+/* RESET E ESTILOS GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    color: #a0210b;
+    text-decoration: none;
+}
+
+/* CABEÇALHO / HERO */
+header {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(18,18,18,1)), 
+                url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+    text-align: center;
+    padding: 100px 20px 60px;
+}
+
+header h1 {
+    font-size: 3rem;
+    color: #bd1e1e;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #cccccc;
+}
+
+/* SEÇÃO SOBRE */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.bio {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 5px solid #a50a0a;
+    margin-bottom: 40px;
+}
+
+.bio h2 {
+    margin-bottom: 15px;
+    color: #f70101;
+}
+
+/* LISTA DE SUCESSOS */
+.hits h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+.hit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.hit-card {
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.hit-card:hover {
+    transform: translateY(-5px);
+    background-color: #282828;
+}
+
+.hit-card h3 {
+    color: #f54c4c;
+    margin-bottom: 8px;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #0a0a0a;
+    color: #777777;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
